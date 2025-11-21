@@ -1,0 +1,6 @@
+services:
+  next-app:
+    image: my-next-app:latest
+    ports:
+      - "7000:9000"
+    restart: always

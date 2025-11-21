@@ -1,6 +1,6 @@
 services:
   next-app:
-    image: my-next-app:latest
+    image: next-js:latest
     ports:
-      - "7000:9000"
+      - "3000:3000"
     restart: always
